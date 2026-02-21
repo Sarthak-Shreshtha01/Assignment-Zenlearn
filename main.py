@@ -32,4 +32,4 @@ if __name__ == "__main__":
     # 2. Run `python ingest.py` to build the RAG database.
     # 3. Put a sample WAV file named 'test_audio.wav' in the root directory.
     # 4. Run `python main.py`
-    run_pipeline("sales.wav")
+    run_pipeline("sales2.wav")
