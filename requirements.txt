@@ -1,0 +1,12 @@
+langchain
+langgraph
+langchain-google-genai
+langchain-community
+langchain-chroma
+pypdf
+SpeechRecognition
+gTTS
+pydub
+duckduckgo-search
+pydantic
+python-dotenv
